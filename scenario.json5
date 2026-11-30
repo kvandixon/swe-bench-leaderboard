@@ -40,7 +40,7 @@
       "manifest": "https://raw.githubusercontent.com/RDI-Foundation/agentbeats-gateway/refs/tags/v0.3/amber-manifest.json5",
       "config": {
         "assessment_config": {
-          "num_instances": 300,
+          "num_instances": 100,
           "shard_index": 0,
           "num_shards": 1
         },
